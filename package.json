@@ -1,0 +1,9 @@
+{
+  "name": "nimra-lms-root",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm run dev --prefix LMS",
+    "backend": "npm run backend --prefix LMS",
+    "frontend": "npm run frontend --prefix LMS"
+  }
+}
